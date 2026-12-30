@@ -30,4 +30,5 @@ Perfil de Cloud Información personal Accediste a Google Cloud con una Cuenta de
 * **Código Fuente:** Licenciado bajo los términos de la **Apache License 2.0**, permitiendo su libre uso, modificación, distribución y comercialización tanto en el ámbito educativo como industrial.
 * **Propiedad Intelectual y Conceptual:** El protocolo filosófico **IAHBECEDARIO** y el concepto del **Código IAH** son propiedad exclusiva de su autor. Cualquier obra derivada debe mantener la atribución correspondiente a **Julio César Argüello Pérez (iOGeminis® / Google LLC México 🇲🇽)**.
 * Sabiduria-IAH_Nota-de-fuente_Art-136-CPEUM.pdf (<img width="950" height="94" alt="iOGeminis+rcs-for-business-logo-black" src="https://github.com/user-attachments/assets/1302b53d-c414-4044-807b-8036641bda0d" />
+https://github.com/iOGeminis/Codigo/blob/main/LICENSE
 )
